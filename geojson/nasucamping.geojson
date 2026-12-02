@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [139.970673,37.123848],
+          [139.967438,37.124363],
+          [139.965729,37.125252],
+          [139.96431,37.125458],
+          [139.963111,37.124861],
+          [139.96431,37.125458],
+          [139.965729,37.125252],
+          [139.967438,37.124363],
+          [139.970673,37.123848]
+        ]
+      },
+      "properties": {
+        "name": "L",
+        "description": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.970673,37.123848]
+      },
+      "properties": {
+        "name": "SE",
+        "description": ""
+      }
+    }
+  ]
+}
