@@ -1043,7 +1043,7 @@
       },
       "properties": {
         "name": "八紘嶺",
-        "description": "<a href=\"yanbushi_1.html\">2008.06.07</a><br />\n<a href=\"shichimenzan.html\">2026.11.22</a><br />"
+        "description": "<a href=\"yanbushi_1.html\">2008.06.07</a><br />\n<a href=\"shichimenzan_1.html\">2026.11.22</a><br />"
       }
     },
     {
@@ -5586,7 +5586,7 @@
       },
       "properties": {
         "name": "七面山",
-        "description": "<a href=\"shichimenzan.html\">2026.11.22</a><br />"
+        "description": "<a href=\"shichimenzan_1.html\">2026.11.22</a><br />"
       }
     }
   ]
