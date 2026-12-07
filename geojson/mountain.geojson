@@ -5588,6 +5588,17 @@
         "name": "七面山",
         "description": "<a href=\"shichimenzan_1.html\">2026.11.22</a><br />"
       }
-    }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [141.15246,38.340543]
+      },
+      "properties": {
+        "name": "大高森",
+        "description": "<a href=\"ootakamori.html\">2026.12.05</a><br />"
+      }
+    },
   ]
 }
